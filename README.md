@@ -56,3 +56,7 @@ The code is under the MIT licence (see `LICENSE`). The data keeps its sources' l
 - IP location by DB-IP ([db-ip.com](https://db-ip.com)), CC BY 4.0.
 
 Inspired by Ryan Hall's sunset maps. Built alongside [Nice Weather](https://nice.jjpcodes.com).
+
+---
+
+[For AI agents](https://jjpcodes.com/agents/sunset-sunrise/)
